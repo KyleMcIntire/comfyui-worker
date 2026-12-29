@@ -18,7 +18,7 @@ checkout() { # folder url commit
 
 case "$1" in
 sources)
-  checkout "$C" https://github.com/comfyanonymous/ComfyUI 086099f5d8886163ef77dc354f8382cb7431582a # v0.43.1
+  checkout "$C" https://github.com/comfyanonymous/ComfyUI 908b255d84823bcd8449ce149bdd1ef3706a6490 # v0.50.0
   checkout "$N/ComfyUI-Impact-Pack" https://github.com/ltdrdata/ComfyUI-Impact-Pack 0982e36024351d3c17d104e3034ce140f2bb5aa3
   checkout "$N/ComfyUI-Impact-Subpack" https://github.com/ltdrdata/ComfyUI-Impact-Subpack 31b729aaa8d5e5c183e2d5b942064a204eec2d34
   ;;

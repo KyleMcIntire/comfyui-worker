@@ -29,4 +29,4 @@ jobs:
           context: .
           build-args: BUILD=${{ matrix.build }}
           provenance: false
-          outputs: type=image,name=${{ steps.name.outputs.image }}:${{ matrix.build }},push=true,oci-mediatypes=true,compression=zstd,compression-level=3
+          outputs: type=image,name=${{ steps.name.outputs.image }}:${{ matrix.build }}-0.50.0,push=true,oci-mediatypes=true,compression=zstd,compression-level=3

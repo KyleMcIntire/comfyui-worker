@@ -1,0 +1,13 @@
+# Python packages held to versions that are known to work together. Anything not listed is whatever is newest at the first setup.
+torch==2.10.0
+torchvision==0.25.0
+torchaudio==2.10.0
+numpy==2.4.4
+transformers==5.8.0
+ultralytics==8.4.216
+kornia==0.8.2
+einops==0.8.2
+scikit-image==0.26.0
+opencv-python==4.13.0.92
+opencv-python-headless==4.13.0.92
+opencv-contrib-python==4.13.0.92
